@@ -1047,6 +1047,18 @@ html,body{background:#f4f4f6}
 #pg-yoy .yy-t3,#pg-yoy .yy-note{font-size:13.5px}
 #pg-yoy .rc-sec{font-size:19px}
 #pg-yoy .tr-gs{font-size:14px}
+#pg-yoy .yy-fx .yy-t thead tr{background:linear-gradient(90deg,#8f84f8 0%,#6a5cf0 50%,#4f3fd9 100%)}
+#pg-yoy .yy-fx .yy-t thead th{background:transparent;border-right:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+#pg-yoy .yy-fx .yy-t thead th:last-child{border-right:0}
+@media (max-width:640px){#pg-yoy .yy-fx .yy-kt th:first-child,#pg-yoy .yy-fx .yy-tc th:first-child{background:#8f84f8}}
+#pg-yoy .yy-ttl{position:relative;overflow:hidden;margin:10px 0 18px;padding:24px 24px 22px;border-radius:16px;background:linear-gradient(135deg,#3fd0c3 0%,#14a898 55%,#0b7f73 100%);box-shadow:0 14px 30px -20px #0b7f73}
+#pg-yoy .yy-ttl::before{content:"";position:absolute;left:-40px;top:-60px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.10);pointer-events:none}
+#pg-yoy .yy-ttl::after{content:"";position:absolute;right:-30px;bottom:-50px;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.12);pointer-events:none}
+#pg-yoy .yy-ttl p{position:relative;z-index:1}
+#pg-yoy .yy-t1{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#fff}
+#pg-yoy .yy-t2{color:#fff}
+#pg-yoy .yy-t3{color:rgba(255,255,255,.88)}
+#pg-yoy .yy-ttl{padding:22px 24px}
 </style>
 
 <div class="shell">
@@ -1173,7 +1185,7 @@ html,body{background:#f4f4f6}
   </section>
   <section class="pg" id="pg-yoy" hidden>
     <button type="button" class="pg-back" data-go="home">← กลับหน้าสรุป</button>
-    <div class="yy-ttl"><p class="yy-t1">Q1–Q4/2026</p><p class="yy-t2">เทียบผลนับทุกไตรมาส</p><p class="yy-t3">Q3 นับ 26–27 ก.ย. · Q4 นับ 19–20 ธ.ค. 2026 <span data-draw="yyScope" data-source="summary"></span></p></div>
+    <div class="yy-ttl"><p class="yy-t1">Q1–Q4/2026</p><p class="yy-t2">เทียบผลนับทุกไตรมาส</p></div>
     <h3 class="rc-sec">Summary <span>(สรุปเทียบ 4 ไตรมาส)</span></h3>
     <div class="yy-tw yy-fx"><table class="yy-t yy-kt" data-draw="yyKpi" data-source="summary"></table></div>
     <h3 class="rc-sec">Top Categories <span>(หมวดที่ผลต่างสะสมสูงสุดแต่ละไตรมาส)</span></h3>
